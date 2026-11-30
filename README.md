@@ -23,9 +23,9 @@ Este repositório contém os códigos utilizados no trabalho desde a captação 
 
 
 ## Acesso ao código
-As informações detalhadas do projeto, incluindo a fundamentação teórica, a metodologia e a análise e discussão dos resultados estão disponíveis no repositório em: [texto]()
-Os códigos utilizados no Arduino estão disponíveis em: [arduino]()
-Os códigos que envolvem uma análise exploratória e o plot dos gráficos encontram-se em: [graficos]()
+As informações detalhadas do projeto, incluindo a fundamentação teórica, a metodologia e a análise e discussão dos resultados estão disponíveis no repositório em: [texto](https://github.com/Gabriel-Oli-Paiva/atmosfera_versus_g-s_ideal/tree/main/texto)
+Os códigos utilizados no Arduino estão disponíveis em: [arduino](https://github.com/Gabriel-Oli-Paiva/atmosfera_versus_g-s_ideal/tree/main/arduino)
+Os códigos que envolvem uma análise exploratória e o plot dos gráficos encontram-se em: [gráficos](https://github.com/Gabriel-Oli-Paiva/atmosfera_versus_g-s_ideal/tree/main/graficos)
 
 ## Autoria
 <div align="center">
