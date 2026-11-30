@@ -2,10 +2,30 @@
 
 <h1 align="center">Atmosfera versus gás ideal: uma avaliação experimental dos limites do modelo termodinâmico</h1>
 
+<p align="center">
+  <img src="Imagens README/CEC26_BrunaFujihashi_v1.png" />
+</p>
+
 **Resumo:** O conceito de gás ideal desempenha um papel fundamental no ensino de Física, contribuindo para a compreensão da natureza dos modelos científicos e de suas limitações. Nesse contexto, este trabalho propõe uma abordagem didática voltada ao aprofundamento desse entendimento, por meio da integração de atividades experimentais e interdisciplinares, com o objetivo de compreender os limites de validade do modelo idealizado a partir de um sistema real. A metodologia empregada combina conhecimentos de computação para a programação e aquisição de dados com Arduino, técnicas de análise estatística e tratamento de dados utilizando Python, além do estudo de sistemas e modelos físicos para a interpretação dos resultados obtidos. No experimento, o gás atmosférico foi aquecido em um recipiente fechado submerso em água, de modo que a troca de calor ocorresse de forma gradual e uniforme. Foi desenvolvida uma prática experimental de baixo custo e fácil implementação, aplicável a diferentes níveis de ensino e capaz de promover uma compreensão mais ampla dos conceitos envolvidos nos modelos de gás utilizados na Termodinâmica e suas respectivas limitações.
 
 ## Introdução
 Este repositório contém os códigos utilizados no trabalho desde a captação dos dados do sensor utilizando o Arduíno, até o armazenamento, tratamento, e análise dos dados utilizando Python. Os códigos também incluem gráficos para análise e visualização dos conceitos abordados. 
+
+## Tecnologias Utilizadas
+- Python (3.13.7): linguagem utilizada para o desenvolvimento do projeto;
+
+- pandas (2.3.3): utilizada para leitura, organização e manipulação de dados;
+
+- NumPy (2.2.6): foi empregada para manipulação de arrays e operações matemáticas;
+
+- Matplotlib (3.10.6): utilizada para a construção de gráficos e visualização dos resultados;
+
+
+
+## Acesso ao código
+As informações detalhadas do projeto, incluindo a fundamentação teórica, a metodologia e a análise e discussão dos resultados estão disponíveis no repositório em: [texto]()
+Os códigos utilizados no Arduino estão disponíveis em: [arduino]()
+Os códigos que envolvem uma análise exploratória e o plot dos gráficos encontram-se em: [graficos]()
 
 ## Autoria
 <div align="center">
