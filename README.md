@@ -13,7 +13,7 @@ Este repositório contém os códigos utilizados no trabalho desde a captação 
 
 ## Estrutura de pastas 
 . <br>
-├── arduino/          # código do microcontrolador (aquisição de pressão e temperatura) <br>
+├── arduino/          # código do microcontrolador (aquisição de pressão e temperatura) e código de Python para salvamento dos dados em um arquivo .csv <br>
 ├── dados/            # medições em CSV <br>
 ├── notebooks/        # tratamento dos dados e gráficos (Figuras 3 e 4 do trabalho) <br>
 ├── docs/             # imagens usadas neste README <br>
