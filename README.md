@@ -13,11 +13,11 @@ Este repositório contém os códigos utilizados no trabalho desde a captação 
 
 ## Estrutura de pastas 
 . <br>
-├── arduino/          # código do microcontrolador (aquisição de pressão e temperatura) e código de Python para salvamento dos dados em um arquivo .csv <br>
-├── dados/            # medições em CSV <br>
-├── notebooks/        # tratamento dos dados e gráficos (Figuras 3 e 4 do trabalho) <br>
-├── docs/             # imagens usadas neste README <br>
-├── requirements.txt  # dependências do Python <br>
+├── Dados/           # medições em CSV <br>
+├── Imagens README/  # imagens usadas neste README <br>
+├── arduino/         # código do microcontrolador (aquisição de pressão e temperatura) e código de Python para salvamento dos dados em um arquivo .csv <br>
+├── graficos/        # tratamento dos dados e gráficos utilizados no pôster além de gráficos complementares <br>
+├── texto/           # terá o trabalho concluído assim que o mesmo for finalizado <br>
 └── README.md
 
 ## Tecnologias Utilizadas
@@ -39,6 +39,8 @@ Os códigos que envolvem uma análise exploratória e o plot dos gráficos encon
 2. Crie um ambiente virtual e abra as dependências;
 3. Abra o notebook de análise;
 4. Execute as células em ordem.
+
+É importante ressaltar que em alguns modelos de Arduíno e de notebook para que os dados sejam salvos corretamente deve-se executar o código do Arduíno, fazendo com que o microcontrolador e o sensor funcionem conforme o configurado. Assim que as medições iniciarem deve-se fechar o IDE que está executando o código do próprio Arduíno e abrir e executar o código para salvamento dos dados em um arquivo do tipo csv.
 
 ## Montagem experimental
 | Item | Descrição |
